@@ -1,0 +1,88 @@
+{
+  "source": "https://api.jolpi.ca/ergast/f1",
+  "collected_at_utc": "2026-12-28T18:40:43.930596+00:00",
+  "start_season": 2014,
+  "end_season": 2025,
+  "totals": {
+    "races": 252,
+    "results": 5105,
+    "qualifying": 5089,
+    "drivers": 62,
+    "constructors": 20,
+    "circuits": 32
+  },
+  "season_audit": [
+    {
+      "season": 2014,
+      "races": 19,
+      "results": 407,
+      "qualifying": 405
+    },
+    {
+      "season": 2015,
+      "races": 19,
+      "results": 378,
+      "qualifying": 374
+    },
+    {
+      "season": 2016,
+      "races": 21,
+      "results": 462,
+      "qualifying": 457
+    },
+    {
+      "season": 2017,
+      "races": 20,
+      "results": 400,
+      "qualifying": 398
+    },
+    {
+      "season": 2018,
+      "races": 21,
+      "results": 420,
+      "qualifying": 420
+    },
+    {
+      "season": 2019,
+      "races": 21,
+      "results": 420,
+      "qualifying": 418
+    },
+    {
+      "season": 2020,
+      "races": 17,
+      "results": 340,
+      "qualifying": 340
+    },
+    {
+      "season": 2021,
+      "races": 22,
+      "results": 440,
+      "qualifying": 439
+    },
+    {
+      "season": 2022,
+      "races": 22,
+      "results": 440,
+      "qualifying": 440
+    },
+    {
+      "season": 2023,
+      "races": 22,
+      "results": 440,
+      "qualifying": 440
+    },
+    {
+      "season": 2024,
+      "races": 24,
+      "results": 479,
+      "qualifying": 479
+    },
+    {
+      "season": 2025,
+      "races": 24,
+      "results": 479,
+      "qualifying": 479
+    }
+  ]
+}
